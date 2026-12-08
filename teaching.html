@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teaching & Outreach · Shaalin Sehra</title>
+  <meta name="description" content="Teaching, outreach and mentoring by Shaalin Sehra: MIT Remote Sensing TA, MIT Splash, Discover EAPS, Scientist in the Classroom (MIT LINK-12), field camp and undergraduate mentoring.">
+  <link rel="icon" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="main">
+  <header class="page-head">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <span class="eyebrow">Teaching &amp; outreach</span>
+      <h1>Sharing the joy<br>of reading rocks</h1>
+      <p class="lead">Some of my favorite days are spent teaching: flying drones with graduate students, handing meteorites to high schoolers, or helping elementary and middle schoolers build their own plate boundaries. Here's what I teach, and the materials I've designed.</p>
+    </div>
+  </header>
+
+  <div class="wrap" style="padding-bottom:80px">
+    <h2>Teaching</h2>
+    <div class="grid grid-3" style="margin-bottom:60px">
+      <div class="role reveal">
+        <div class="when">Fall 2026</div>
+        <h3>Teaching Assistant, 12.421 Remote Sensing</h3>
+        <div class="where">MIT</div>
+        <p>Designed and taught a drone-survey exercise and co-created a Python GIS lab on an ancient lake in Jezero crater, Mars; led hands-on labs and graded assignments.</p>
+      </div>
+      <div class="role reveal">
+        <div class="when">January 2024</div>
+        <h3>Geology Field Camp Manager</h3>
+        <div class="where">MIT EAPS · Nevada desert · with O. Jagoutz &amp; K. Bergmann</div>
+        <p>Ran field logistics and taught about 20 students wilderness safety, camp management and navigation.</p>
+      </div>
+      <div class="role reveal">
+        <div class="when">2021</div>
+        <h3>Teaching Assistant, EARS 1: How the Earth Works</h3>
+        <div class="where">Dartmouth College</div>
+        <p>Led weekly geology labs, graded assignments, held office hours and advised students on geoscience careers.</p>
+      </div>
+    </div>
+
+    <h2>Teaching with drones</h2>
+    <div class="grid grid-2" style="align-items:start;margin-bottom:26px">
+      <div class="reveal">
+        <p class="lead">I teach drone remote sensing to my research group and in MIT's remote-sensing class: how RTK GPS pins every photo down to a few centimeters, how hundreds of overlapping photos become 3D terrain models, and how a multispectral drone sees light our eyes can't.</p>
+        <p>Students plan and fly real surveys with a DJI Mavic 3 Multispectral, then process the photos into maps themselves.</p>
+      </div>
+      <figure class="reveal" style="margin:0"><img src="media/img/drone-class-group.jpg" alt="A remote-sensing class posing on a sports field for a drone photo, with survey gear beside them" style="border-radius:var(--radius-sm);box-shadow:var(--shadow)"><figcaption class="where" style="margin-top:8px">Class photo, taken by the drone we were learning to fly (2026).</figcaption></figure>
+    </div>
+
+    <section class="toy-wrap reveal" aria-labelledby="specTitle" style="margin-bottom:30px">
+      <div class="toy spectral">
+        <h3 id="specTitle">Try it: see a field in different light</h3>
+        <p class="toy-note">These maps come from one drone flight over Briggs Field at MIT during our class (September 2026). Pick a layer, then drag the slider to compare it with what your eyes would see.</p>
+        <div class="toy-controls">
+          <div class="seg" role="group" aria-label="Map layer">
+            <button type="button" data-layer="cir" aria-pressed="true">Near-infrared</button>
+            <button type="button" data-layer="ndvi" aria-pressed="false">Plant health (NDVI)</button>
+            <button type="button" data-layer="dem" aria-pressed="false">Elevation</button>
+          </div>
+        </div>
+        <div class="swipe" id="swipe">
+          <img src="media/img/spec-rgb.jpg" alt="True-color drone map of a grass sports field with parked cars along one side">
+          <div class="swipe-top"><img id="specLayer" src="media/img/spec-cir.jpg" alt="The same field in the selected layer"></div>
+          <div class="swipe-bar" aria-hidden="true"><span>⇆</span></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Drag to compare with true color">
+        </div>
+        <p class="spec-why" id="specWhy"></p>
+      </div>
+    </section>
+
+    <div class="grid grid-3" style="margin-bottom:60px">
+      <figure class="reveal" style="margin:0"><img src="media/img/drone-class-setup.jpg" alt="Students setting up survey equipment on a grass field" style="border-radius:var(--radius-sm);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover"><figcaption class="where" style="margin-top:8px">Setting up for a survey flight</figcaption></figure>
+      <figure class="reveal" style="margin:0"><img src="media/img/drone-class-flying.jpg" alt="A student walking across the field holding a drone controller" style="border-radius:var(--radius-sm);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover"><figcaption class="where" style="margin-top:8px">Taking the controls</figcaption></figure>
+      <figure class="reveal" style="margin:0"><img src="media/img/drone-lab-charles.jpg" alt="Drone view over MIT athletic fields toward the Charles River and the Boston skyline" style="border-radius:var(--radius-sm);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover"><figcaption class="where" style="margin-top:8px">The view from up there</figcaption></figure>
+    </div>
+
+    <h2>A Python GIS lab on Mars</h2>
+    <div class="grid grid-2" style="align-items:center;margin-bottom:60px">
+      <div class="reveal">
+        <p class="lead">With Ze-Wen Koh, I co-created a hands-on lab where students use Python mapping tools to rebuild the ancient lake that once filled Jezero crater on Mars, then explore the rocks the Perseverance rover has analyzed along its path.</p>
+        <p>Students work with real elevation models, the lake's outline and rover data in a Jupyter notebook. The materials are open on GitHub.</p>
+        <p style="margin-top:14px"><a class="btn btn-primary" href="https://github.com/kohzewen/jezero_lake_lab">See the Jezero lake lab on GitHub</a></p>
+      </div>
+      <div class="role reveal">
+        <div class="when">What students do</div>
+        <ul style="margin:8px 0 0;padding-left:20px">
+          <li>Load Mars elevation maps and rover data with Python</li>
+          <li>Measure how deep and how big the crater lake was</li>
+          <li>Map rock compositions along the rover's traverse</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Outreach</h2>
+    <div class="grid grid-3" style="margin-bottom:30px">
+      <div class="role reveal">
+        <div class="when">2026 – present</div>
+        <h3>Scientist in the Classroom</h3>
+        <div class="where">MIT LINK-12 · Boston-area schools</div>
+        <p>Taught Earth-science and plate-tectonics lessons to elementary classes (spring 2026), and designed a hands-on geology and plate-tectonics lesson for middle schoolers (January 2027).</p>
+      </div>
+      <div class="role reveal">
+        <div class="when">2025 – present</div>
+        <h3>Instructor, MIT Splash</h3>
+        <div class="where">MIT Educational Studies Program</div>
+        <p>Splash is a weekend of classes taught by MIT students to local high schoolers. With Grace Fanson, I co-designed and co-taught <i>A Tour of the Terrestrial Planets</i> for 30 students: a tour of rocky and icy worlds from Mercury to Enceladus, then real meteorites to identify and crater counting to work out which surfaces are older.</p>
+      </div>
+      <div class="role reveal">
+        <div class="when">2025 – present</div>
+        <h3>Educational Lead, Discover EAPS</h3>
+        <div class="where">MIT EAPS pre-orientation program</div>
+        <p>Led sessions on New England geology and meteorites for incoming first-year MIT students.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:40px">Materials I've made</h3>
+    <div class="grid grid-3 materials" style="margin-bottom:60px">
+      <a class="reveal mat" href="files/teaching/splash-terrestrial-planets-slides.pdf"><figure style="margin:0"><img src="media/img/teach-splash-title.jpg" alt="Title slide: A tour of the terrestrial planets, by Grace Fanson and Shaalin Sehra"><figcaption class="where" style="margin-top:8px">Splash lecture slides: "A tour of the terrestrial planets" <span class="dl">PDF</span></figcaption></figure></a>
+      <a class="reveal mat" href="files/teaching/splash-meteorite-worksheet.pdf"><figure style="margin:0"><img src="media/img/teach-splash-meteorites.jpg" alt="Meteorite classification worksheet with observation questions"><figcaption class="where" style="margin-top:8px">Meteorite classification worksheet (Splash &amp; Discover EAPS) <span class="dl">PDF</span></figcaption></figure></a>
+      <a class="reveal mat" href="files/teaching/splash-meteorite-cheat-sheet.pdf"><figure style="margin:0"><img src="media/img/teach-meteorite-cheatsheet.jpg" alt="Meteorite types cheat sheet"><figcaption class="where" style="margin-top:8px">Meteorite cheat sheet <span class="dl">PDF</span></figcaption></figure></a>
+      <a class="reveal mat" href="files/teaching/discover-eaps-geology-slides.pdf"><figure style="margin:0"><img src="media/img/teach-deaps-slides.jpg" alt="Title slide: Geology: New England to Space"><figcaption class="where" style="margin-top:8px">Discover EAPS lecture: "Geology: New England → Space!" <span class="dl">PDF</span></figcaption></figure></a>
+      <a class="reveal mat" href="https://github.com/kohzewen/jezero_lake_lab"><figure style="margin:0"><img src="media/img/teach-jezero-lab.jpg" alt="Title slide: Intro to Python-Based GIS, Analysis of an Ancient Lake on Mars, by Ze-Wen Koh and Shaalin Sehra"><figcaption class="where" style="margin-top:8px">Jezero crater lake lab (Python, with Ze-Wen Koh) <span class="dl">GitHub</span></figcaption></figure></a>
+      <div class="role reveal" style="display:flex;flex-direction:column;justify-content:center">
+        <h3>Want to use them?</h3>
+        <p>I'm happy to share my lesson plans and worksheets with teachers. <a href="mailto:shaalin@mit.edu">Email me</a>.</p>
+      </div>
+    </div>
+
+    <h2>Mentoring</h2>
+    <div class="grid grid-2">
+      <div class="role reveal">
+        <div class="when">2024 – present</div>
+        <h3>Research mentor to MIT undergraduates</h3>
+        <p>I supervise undergraduate research projects on Mars landforms, rock hardness on Atlantic volcanic islands, and cosmogenic dating.</p>
+      </div>
+      <div class="role reveal">
+        <div class="when">2024 – present</div>
+        <h3>Graduate Application Mentor Program, MIT</h3>
+        <p>I've advised 5+ prospective PhD applicants on applications, research paths and funding. Thinking about grad school in Earth or planetary science? Reach out!</p>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>

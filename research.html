@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research · Shaalin Sehra</title>
+  <meta name="description" content="Research by Shaalin Sehra: landslides and habitability on Mars, streams on Cabo Verde, and how grain shape changes sediment transport.">
+  <link rel="icon" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="main">
+  <header class="page-head">
+    <div class="topo" aria-hidden="true"></div>
+    <div class="wrap">
+      <span class="eyebrow">Research</span>
+      <h1>Reading climate history<br>in landforms</h1>
+      <p class="lead">Water leaves fingerprints on landscapes: in how far landslides run, where streams choose to flow, and how sediment grains move. I read those fingerprints on Earth and Mars, using satellite and drone mapping, fieldwork, laboratory experiments, numerical models and machine learning.</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <article class="theme p-mars" id="mars">
+      <figure class="theme-media reveal">
+        <img src="media/img/valles-marineris.jpg" alt="Colorized elevation map of Valles Marineris on Mars: deep blue canyon floors cutting through red-orange plateaus">
+        <figcaption>Valles Marineris, the largest canyon system in the Solar System (elevation map).</figcaption>
+      </figure>
+      <div class="reveal">
+        <h2>Habitability through time in Valles Marineris, Mars</h2>
+        <p>Valles Marineris preserves about 3.7 billion years of Martian history and abundant evidence of past surface water, yet how long that water lasted, which is key for life, is still poorly known.</p>
+        <p>I map and date landforms that record past water, such as landslides, to reconstruct how the canyon's climate and habitability changed through time. This work is supported by a NASA FINESST grant.</p>
+        <ol class="questions">
+          <li>How long did liquid water persist in Valles Marineris?</li>
+          <li>When, and how quickly, did Mars dry out?</li>
+          <li>Where did habitable conditions last the longest?</li>
+        </ol>
+      </div>
+    </article>
+
+    <article class="theme p-fogo" id="fogo">
+      <figure class="theme-media reveal">
+        <video data-autoplay muted loop playsinline controls poster="media/video/fogo-stream.jpg" aria-label="Drone flight over a gray stream channel winding through black lava above a village on Fogo">
+          <source src="media/video/fogo-stream.mp4" type="video/mp4">
+        </video>
+        <figcaption>A stream channel winding through young lava on Fogo, Cabo Verde (drone footage, 2025).</figcaption>
+      </figure>
+      <div class="reveal">
+        <h2>Streams on Cabo Verde</h2>
+        <p>On Fogo, Cabo Verde, a young volcanic island, I study how streams begin and evolve on fresh basaltic landscapes. Fogo is young, basaltic, sparsely vegetated and dry, which makes it an exceptional analog for early Mars, and what we learn there applies to volcanic and arid landscapes around the world.</p>
+        <p>My work combines drone mapping, field sampling and laboratory measurements with landscape-evolution modeling.</p>
+        <ol class="questions">
+          <li>What drives river initiation and evolution on young basaltic terrains?</li>
+          <li>What can a young volcanic island teach us about rivers on early Mars?</li>
+          <li>How do these lessons carry over to other volcanic and arid landscapes on Earth?</li>
+        </ol>
+      </div>
+    </article>
+
+    <article class="theme p-grains" id="grains">
+      <figure class="theme-media reveal">
+        <video data-autoplay muted loop playsinline controls poster="media/video/grains-side-by-side.jpg" aria-label="Slow-motion side view of glass spheres (top) and painted natural gravel (bottom) moving along a laboratory river bed">
+          <source src="media/video/grains-side-by-side.mp4" type="video/mp4">
+        </video>
+        <figcaption>Both shapes at the same flow strength: glass spheres (top) and natural gravel (bottom), slowed 8.7×.</figcaption>
+        <video data-autoplay muted loop playsinline controls poster="media/video/grains-tracking.jpg" aria-label="Video wipe revealing tracking lines drawn by a computer-vision model on top of moving glass spheres" style="margin-top:16px">
+          <source src="media/video/grains-tracking.mp4" type="video/mp4">
+        </video>
+        <figcaption>My tracking pipeline finds and follows each moving grain. Flume experiments from Deal et al. (2023).</figcaption>
+      </figure>
+      <div class="reveal">
+        <h2>Does grain shape change how rivers move sediment?</h2>
+        <p>Predicting how much sediment rivers carry matters for everything from flood hazards to reconstructing ancient climates on Mars, yet our models remain imprecise. A big source of uncertainty is <b>grain shape</b>: lab experiments and models often use perfect spheres, but real gravel is angular.</p>
+        <p>Using high-speed videos of glass spheres and natural gravel in a laboratory flume, I built a computer-vision pipeline that detects and tracks millions of individual grains, so I can see exactly how they start moving, hop and land. Shape matters beyond rivers, too: <b>microplastics</b> come in all shapes, and predicting where they travel and where they linger means accounting for shape.</p>
+        <p style="margin-top:14px"><a class="btn btn-dark" href="AGU2026/">AGU 2026 poster, videos &amp; extras</a></p>
+      </div>
+    </article>
+
+    <section class="toy-wrap reveal" aria-labelledby="toyTitle">
+      <div class="toy">
+        <h3 id="toyTitle">Make the river flow stronger</h3>
+        <p class="toy-note">Every path here is a <b>real grain track from my flume data</b> (experiments of Deal et al., 2023), replayed about 8× slower than real time. The trails use the same colors as my tracking videos. Pick a grain shape, then drag the slider to change the flow strength.</p>
+        <div class="toy-controls">
+          <div class="seg" role="group" aria-label="Grain shape">
+            <button type="button" data-shape="spheres" aria-pressed="true">Glass spheres</button>
+            <button type="button" data-shape="gravel" aria-pressed="false">Natural gravel</button>
+          </div>
+          <label class="slider" for="flow">Flow strength
+            <input id="flow" type="range" min="0" max="2" step="1" value="1">
+          </label>
+          <span id="flowOut" class="flow-out"></span>
+        </div>
+        <canvas id="bedload" aria-label="Animation of real tracked grains hopping and rolling over a packed river bed"></canvas>
+        <p class="toy-legend"><span><i style="background:#D6604D"></i>rolling or sliding</span><span><i style="background:#92C5DE"></i>hopping 1–2 grain diameters up</span><span><i style="background:#2166AC"></i>hopping higher</span></p>
+        <small>Flow strength is the Shields number (τ*), a measure of how hard the water pushes on the bed. Each setting replays about 10 seconds of one experiment, then loops. The spheres and gravel runs were done at similar, not identical, flow strengths. Gravel outlines are traced from real grains in my segmentation of the flume video, painted like the real ones.</small>
+      </div>
+    </section>
+
+    <section id="undergrad" class="undergrad">
+      <span class="eyebrow">Undergraduate research · Dartmouth College</span>
+      <h2>Before MIT: Arctic rocks and ancient supercontinents</h2>
+      <p class="lead">At Dartmouth I studied sedimentology and tectonics in the <a href="http://sites.dartmouth.edu/strausslab/">Sedimentary Geology, Tectonics, and Historical Geobiology Group</a> with Justin Strauss.</p>
+      <div class="grid grid-2" style="margin-top:30px">
+        <article class="card reveal">
+          <div class="media"><img src="media/img/ak-2.jpg" alt="Fieldwork on a rocky ridge in the Brooks Range, Alaska"></div>
+          <div class="body">
+            <span class="kicker">Honors thesis · 2023</span>
+            <h3>Stratigraphy and provenance of the Kekiktuk Conglomerate, northeastern Brooks Range, Alaska</h3>
+            <p>Mapping, measured sections and petrography from a backpacking expedition in the Arctic National Wildlife Refuge (2022). This work is now published in <a href="https://doi.org/10.1130/B38981.1">GSA Bulletin</a>.</p>
+            <details><summary>Read the abstract</summary>
+              <p>This study provides the first detailed investigation of the Mississippian Kekiktuk Conglomerate of the Endicott Group in the headwaters of the Sheenjek River, northeastern Brooks Range, Alaska. During the summer of 2022, we mapped exposures of the Kekiktuk Conglomerate and an equivalent informal unit (the Chandalar unit) in three thrust sheets, measured stratigraphic sections, and collected samples for petrographic analysis. The units were deposited in a transgressive fluvial coarse braided stream to delta complex, suggesting an active tectonic setting and providing context for the passive-to-active margin transition.</p>
+            </details>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="media"><img src="media/img/arctic-map.jpg" alt="Simplified geologic map of the Arctic with yellow dots marking detrital zircon sample locations"></div>
+          <div class="body">
+            <span class="kicker">Research project · 2021</span>
+            <h3>Detrital zircon geochronology of the Neoproterozoic–Paleozoic circum-Arctic</h3>
+            <p>I compiled and analyzed the largest circum-Arctic detrital-zircon database to constrain when the supercontinent Rodinia broke apart, which coincided with "Snowball Earth". With Karol Faehnrich and Justin Strauss.</p>
+            <details><summary>Read the abstract</summary>
+              <p>During the Neoproterozoic (541–1000 million years ago), Earth was plunged into a global glaciation called Snowball Earth, which coincided with the formation and breakup of the supercontinent Rodinia. This project compiled and analyzed Neoproterozoic circum-Arctic uranium–lead and lutetium–hafnium zircon ages to explore which rock formations shared sediment sources, and whether they later became part of Laurentia or Baltica, with a case study of provenance changes across Svalbard.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>
